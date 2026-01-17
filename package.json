@@ -152,7 +152,7 @@
     "gulp-changed": "2.0.0",
     "gulp-minifier": "^0.2.2",
     "gulp-ngc": "0.2.0",
-    "gulp-sass": "3.1.0",
+    "gulp-sass": "6.0.1",
     "gulp-sourcemaps": "2.5.0",
     "gulp-string-replace": "0.4.0",
     "gulp-uglify": "2.1.2",
